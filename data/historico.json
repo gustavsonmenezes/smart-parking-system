@@ -1,0 +1,62 @@
+[
+  {
+    "vagas": 3,
+    "status": "LIVRE",
+    "horario": "14:30:45",
+    "ultima_atualizacao": "2026-06-18 10:57:42"
+  },
+  {
+    "vagas": 1,
+    "status": "LIVRE",
+    "horario": "11:14:34",
+    "ultima_atualizacao": "2026-06-18 11:14:34"
+  },
+  {
+    "vagas": 2,
+    "status": "LIVRE",
+    "horario": "11:21:19",
+    "ultima_atualizacao": "2026-06-18 11:21:19"
+  },
+  {
+    "vagas": 3,
+    "status": "LIVRE",
+    "horario": "11:21:32",
+    "ultima_atualizacao": "2026-06-18 11:21:32"
+  },
+  {
+    "vagas": 3,
+    "status": "LIVRE",
+    "horario": "09:13:32",
+    "ultima_atualizacao": "2026-06-19 09:13:32"
+  },
+  {
+    "vagas": 5,
+    "status": "LIVRE",
+    "horario": "09:59:31",
+    "ultima_atualizacao": "2026-06-19 09:59:31"
+  },
+  {
+    "vagas": 4,
+    "status": "LIVRE",
+    "horario": "09:59:41",
+    "ultima_atualizacao": "2026-06-19 09:59:41"
+  },
+  {
+    "vagas": 3,
+    "status": "LIVRE",
+    "horario": "10:00:27",
+    "ultima_atualizacao": "2026-06-19 10:00:27"
+  },
+  {
+    "vagas": 2,
+    "status": "LIVRE",
+    "horario": "10:00:32",
+    "ultima_atualizacao": "2026-06-19 10:00:32"
+  },
+  {
+    "vagas": 1,
+    "status": "LIVRE",
+    "horario": "10:00:46",
+    "ultima_atualizacao": "2026-06-19 10:00:47"
+  }
+]
